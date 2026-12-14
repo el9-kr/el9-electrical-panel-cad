@@ -5,7 +5,11 @@
 [![Simulator](https://img.shields.io/badge/Ladder%20Simulator-el9.kr%2Fsimulator-FF9500?style=for-the-badge)](https://el9.kr/simulator)
 [![Korean](https://img.shields.io/badge/한국어-el9.kr%2Fko-6E7681?style=for-the-badge)](https://el9.kr/ko)
 
-![EL9 Free Online Electrical Control Panel CAD and Ladder Simulator](images/og-image.jpg)
+![EL9 Studio — Meeting Sheet, MindMap, Live Commissioning Panel, Backplate Layout & Wiring Audit](images/el9-studio-commissioning-workspace-en.png)
+
+> *EL9 Studio all-in-one browser workspace: Project Meeting Sheet, MindMap-to-Ladder, Live Commissioning Panel, 1:1 Backplate Layout & Wiring Audit.*
+>
+> *"We’re sorry. We automate the schematics, layout, and live testing—you still have to wire the cabinet."*
 
 **EL9** ([el9.kr](https://el9.kr/)) is a **free web-based electrical control panel design software and motor/PLC ladder simulator** that runs directly in your browser with **zero installation** and **no signup**.
 
