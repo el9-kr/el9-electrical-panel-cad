@@ -3,6 +3,7 @@
 [![Live Web App](https://img.shields.io/badge/Web%20App-el9.kr-0A84FF?style=for-the-badge)](https://el9.kr/)
 [![Panel CAD](https://img.shields.io/badge/Panel%20CAD-el9.kr%2Fpanel--cad-30D158?style=for-the-badge)](https://el9.kr/panel-cad)
 [![Simulator](https://img.shields.io/badge/Ladder%20Simulator-el9.kr%2Fsimulator-FF9500?style=for-the-badge)](https://el9.kr/simulator)
+[![30s Live Demo](https://img.shields.io/badge/YouTube-30s%20Live%20Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/kLzLsNouISI)
 [![Korean](https://img.shields.io/badge/한국어-el9.kr%2Fko-6E7681?style=for-the-badge)](https://el9.kr/ko)
 
 ![EL9 Studio — Meeting Sheet, MindMap, Live Commissioning Panel, Backplate Layout & Wiring Audit](images/el9-studio-commissioning-workspace-en.png)
@@ -22,6 +23,8 @@ Instead of drawing dumb lines on a blank 2D canvas, enter your 3-phase motor loa
 - **Panel CAD & 3-Line Diagram Overview (EN):** https://el9.kr/panel-cad
 - **Control Panel & Motor Starter Simulator (EN):** https://el9.kr/simulator
 - **EL9 Studio (Interactive Editor & Exporter):** https://el9.kr/ladder
+- **30-Second Live Commissioning Demo (YouTube):** https://youtu.be/kLzLsNouISI
+- **Official YouTube Channel:** https://www.youtube.com/@el9-kr
 - **한국어 메인 / 계산기 (KO):** https://el9.kr/ko
 
 ---
