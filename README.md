@@ -4,6 +4,7 @@
 [![Panel CAD](https://img.shields.io/badge/Panel%20CAD-el9.kr%2Fpanel--cad-30D158?style=for-the-badge)](https://el9.kr/panel-cad)
 [![Simulator](https://img.shields.io/badge/Ladder%20Simulator-el9.kr%2Fsimulator-FF9500?style=for-the-badge)](https://el9.kr/simulator)
 [![30s Live Demo](https://img.shields.io/badge/YouTube-30s%20Live%20Demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/kLzLsNouISI)
+[![Google Play](https://img.shields.io/badge/Google%20Play-EL9%20FIELD-414141?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=com.el9field.app)
 [![Korean](https://img.shields.io/badge/한국어-el9.kr%2Fko-6E7681?style=for-the-badge)](https://el9.kr/ko)
 
 ![EL9 Studio — Meeting Sheet, MindMap, Live Commissioning Panel, Backplate Layout & Wiring Audit](images/el9-studio-commissioning-workspace-en.png)
@@ -24,8 +25,18 @@ Instead of drawing dumb lines on a blank 2D canvas, enter your 3-phase motor loa
 - **Control Panel & Motor Starter Simulator (EN):** https://el9.kr/simulator
 - **EL9 Studio (Interactive Editor & Exporter):** https://el9.kr/ladder
 - **30-Second Live Commissioning Demo (YouTube):** https://youtu.be/kLzLsNouISI
+- **90-Second Forward/Reverse (F/R) Tutorial (YouTube):** https://youtu.be/aaSA8VJ1GZc
 - **Official YouTube Channel:** https://www.youtube.com/@el9-kr
+- **EL9 FIELD Offline Mobile Calculator (Google Play):** https://play.google.com/store/apps/details?id=com.el9field.app
 - **한국어 메인 / 계산기 (KO):** https://el9.kr/ko
+
+---
+
+## Video Demos
+
+| 90s Forward/Reverse (F/R) Motor Interlock Tutorial | 30s Live Commissioning & EOCR Trip Demo |
+|---|---|
+| [![90s Forward/Reverse Motor Interlock Tutorial](https://img.youtube.com/vi/aaSA8VJ1GZc/hqdefault.jpg)](https://youtu.be/aaSA8VJ1GZc) | [![30s Live Commissioning & EOCR Trip Demo](https://img.youtube.com/vi/kLzLsNouISI/hqdefault.jpg)](https://youtu.be/kLzLsNouISI) |
 
 ---
 
